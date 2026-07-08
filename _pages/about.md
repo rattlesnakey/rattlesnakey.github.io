@@ -41,13 +41,13 @@ All in all, I aim to improve the **speciality** and **interpretability** of mode
 <!-- \* denotes equal contribution -->
 
 <!-- Preprint 2026 Survey -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/survey.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Computer Science Review 2026</div><img src='images/survey.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in Large Language Models** 
 
 `Hengyuan Zhang`, Zhihao Zhang, Mingyang Wang, et al., Sophia Ananiadou, Tao Gui, Ruobing Xie, Hayden Kwok-Hay So, Hinrich Schütze, Xuanjing Huang, Qi Zhang, Ngai Wong
 
-[[Paper]](https://arxiv.org/pdf/2601.14004) | [[Code]](https://github.com/rattlesnakey/Awesome-Actionable-MI-Survey) | [机器之心](https://mp.weixin.qq.com/s/Nrd-hpkkN9HT6cfickVY0Q) | *Natural Language Processing, Actionable Mechanistic Interpretability* | *Journal Preprint*
+[[Paper]](https://arxiv.org/pdf/2601.14004) | [[Code]](https://github.com/rattlesnakey/Awesome-Actionable-MI-Survey) | [机器之心](https://mp.weixin.qq.com/s/Nrd-hpkkN9HT6cfickVY0Q) | *Natural Language Processing, Actionable Mechanistic Interpretability* | *JCR Q1 Journal (IF: 12.7)*
 
 - This paper presents a practical survey that reframes mechanistic interpretability under a unified “Locate, Steer, and Improve” pipeline, systematically transforming MI from an observational analysis into an actionable framework for model intervention and improvement.
 
@@ -86,7 +86,7 @@ Zunhai Su, `Hengyuan Zhang`, et al., Jing Xiong, Hui Shen, Chaofan Tao, Taiqiang
 
 
 <!-- ACL 2025 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='images/PerSyn.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2026 (Oral⭐, Nominated for Best Paper Candidate)</div><img src='images/PerSyn.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Find Your Optimal Teacher: Personalized Data Synthesis via Router-Guided Multi-Teacher Distillation** 
 
