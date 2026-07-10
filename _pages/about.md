@@ -386,7 +386,7 @@ Cunliang Kong, Yujie Wang, Ruining Chong, Liner Yang, `Hengyuan Zhang`, Erhong 
   
 <img class="svg" src="/images/tencent-logo.png" width="60pt"> Tencent Rhino-Bird Elite Research Program, Shenzhen
 <br>
-- *Sept. 2025 - Present*, Research Intern
+- *Sept. 2025 - Jul.*, Research Intern
 
 <!-- <br> -->
 
