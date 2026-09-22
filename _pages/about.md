@@ -510,11 +510,11 @@ Cunliang Kong, Yujie Wang, Ruining Chong, Liner Yang, `Hengyuan Zhang`, Erhong 
   </div>
   <div style="width: 22%; text-align: center; position: relative;">
     <img src="images/singing1.jpg" alt="Singing 3" style="width: 100%; border-radius: 8px; aspect-ratio: 1; object-fit: cover;" />
-    <a href="https://www.xiaohongshu.com/discovery/item/67efe4ac000000001202d0c5?source=webshare&xhsshare=pc_web&xsec_token=ABX0dqg2iOwWFvi88JTOIgudhF40KsyZs8E6nDRT_b9Y0=&xsec_source=pc_share" target="_blank" style="display: inline-block; margin-top: 8px; padding: 4px 8px; background-color: #f8f9fa; border-radius: 4px; font-size: 0.85em; color: #d9534f; text-decoration: none; font-weight: bold; border: 1px solid #ddd; transition: 0.3s;">▶️ Watch Video</a>
+    <a href="https://xhslink.cn/o/12Ts05yJIa7" target="_blank" style="display: inline-block; margin-top: 8px; padding: 4px 8px; background-color: #f8f9fa; border-radius: 4px; font-size: 0.85em; color: #d9534f; text-decoration: none; font-weight: bold; border: 1px solid #ddd; transition: 0.3s;">▶️ Watch Video</a>
   </div>
   <div style="width: 22%; text-align: center; position: relative;">
     <img src="images/singing2.jpg" alt="Singing 4" style="width: 100%; border-radius: 8px; aspect-ratio: 1; object-fit: cover;" />
-    <a href="https://www.xiaohongshu.com/explore/6873c7f300000000100252be?source=webshare&xhsshare=pc_web&xsec_token=ABOo4uYc8fjwpZi8TWiDAk6hU3L_YocGmsJwrDj0MQxjw=&xsec_source=pc_share" target="_blank" style="display: inline-block; margin-top: 8px; padding: 4px 8px; background-color: #f8f9fa; border-radius: 4px; font-size: 0.85em; color: #d9534f; text-decoration: none; font-weight: bold; border: 1px solid #ddd; transition: 0.3s;">▶️ Watch Video</a>
+    <a href="https://xhslink.cn/o/2hHmwf3llLf" target="_blank" style="display: inline-block; margin-top: 8px; padding: 4px 8px; background-color: #f8f9fa; border-radius: 4px; font-size: 0.85em; color: #d9534f; text-decoration: none; font-weight: bold; border: 1px solid #ddd; transition: 0.3s;">▶️ Watch Video</a>
   </div>
 </div>
 
