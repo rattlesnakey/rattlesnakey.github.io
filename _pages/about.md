@@ -16,7 +16,7 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-🤓 Hey folks! I am Hengyuan Zhang (张恒源 in Chinese), a first-year PhD student in the [Ngai Lab](https://hku-ngai.github.io/) at the University of Hong Kong. Before going to college, I grew up in Xiamen, a beautiful coastal city in China.
+🤓 Hey folks! I am Hengyuan Zhang (张恒源 in Chinese), a second-year PhD student in the [Ngai Lab](https://hku-ngai.github.io/) at the University of Hong Kong. Before going to college, I grew up in Xiamen, a beautiful coastal city in China.
 <!-- [HKU NGai Lab](https://hku-ngai.github.io/) -->
 <!-- Currently, I am a master's student (3rd year) at Tsinghua University under the supervision of Prof. [Yong Jiang](https://www.semanticscholar.org/author/Yong-Jiang/101321464) and Prof. [Yujiu Yang](https://scholar.google.com/citations?user=4gH3sxsAAAAJ&hl=zh-CN).  -->
 <!-- Currently, I am a master's student (3rd year) at Tsinghua University. -->
@@ -40,7 +40,7 @@ All in all, I aim to improve the **speciality** and **interpretability** of mode
 # 📝 Publications
 <!-- \* denotes equal contribution -->
 
-<!-- Preprint 2026 Survey -->
+<!-- MI 2026 Survey -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Computer Science Review 2026</div><img src='images/survey.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in Large Language Models** 
@@ -54,7 +54,9 @@ All in all, I aim to improve the **speciality** and **interpretability** of mode
 </div>
 </div>
 
-<!-- Preprint 2026 Survey -->
+
+
+<!-- Preprint AS 2026 Survey -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/AS-Survey.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Attention Sink in Transformers: A Survey on Utilization, Interpretation, and Mitigation** 
@@ -68,15 +70,29 @@ Zunhai Su, `Hengyuan Zhang`, et al., Jing Xiong, Hui Shen, Chaofan Tao, Taiqiang
 </div>
 </div>
 
+<!-- Preprint 2026 SPS -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/SPS.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+**Efficient Reasoning Exploration via State-Conditioned Latent Steering with Progress Guidance** 
+
+`Hengyuan Zhang`, Chenming Shang, Zunhai Su, Xiao Liang, Jing Xiong, Dawei Li, Shiping Yang, Kailai Yang, Ruobing Xie, Hayden Kwok-Hay So, Ngai Wong
+
+[[Paper]](https://arxiv.org/pdf/2609.24066) | [[Code]](https://github.com/rattlesnakey/SPS) | *Natural Language Processing, Efficient Reasoning* | *Conference Preprint*
+
+- This paper proposes SPS, a training-free latent steering framework for guiding model reasoning toward meaningful progress, increasing the chance of finding a correct solution with fewer rollouts.
+
+</div>
+</div>
+
 
 <!-- Preprint 2026 NSDS -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/NSDS.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/NSDS.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Beyond Outliers: A Data-Free Layer-wise Mixed-Precision Quantization Approach Driven by Numerical and Structural Dual-Sensitivity** 
 
 `Hengyuan Zhang`, Xinrong Chen, Zunhai Su, Xiao Liang, et al., Wei Zhang, Ruobing Xie, Lei Jiang, Hayden Kwok-Hay So, Ngai Wong
 
-[[Paper]](https://arxiv.org/pdf/2603.17354) | [[Code]](https://github.com/rattlesnakey/NSDS) | *Natural Language Processing, Interpretability in Quantization* | *Preprint*
+[[Paper]](https://arxiv.org/pdf/2603.17354) | [[Code]](https://github.com/rattlesnakey/NSDS) | *Natural Language Processing, Interpretability in Quantization* | *CCF-B Conference*
 
 - This paper proposes NSDS, a data-free layer-wise mixed-precision quantization approach that leverages the dual-sensitivity of numerical and structural features to guide the bit allocation process.
 
@@ -156,6 +172,17 @@ Zunhai Su, `Hengyuan Zhang`, et al., Jing Xiong, Hui Shen, Chaofan Tao, Taiqiang
 </div>
 </div>
 
+
+- <span style="background-color:rgba(2,34,141);color:white">Preprint 2026</span>
+ **Massive Activations in Hybrid Linear Attention Large Language Models: Pre-Attention Spikes and Inter-Spike Plateaus** \\
+Zunhai Su, Bohan Sun, Xialie Zhuang, et al., `Hengyuan Zhang`, Zhongzhu Zhou, Tiantian Zhang, Ngai Wong, Chuan-Wei Kuo\\
+[[Paper]](https://arxiv.org/pdf/2608.12149) | [[Code]](https://github.com/StartLuxLabs/Massive-Activations-HLA) | *Natural Language Processing, Model Quantization* | *Conference Preprint*
+
+
+- <span style="background-color:rgba(2,34,141);color:white">EMNLP 2026</span>
+ **Mechanistic Interpretability for Understanding Language Abilities in Large Language Models: A Survey** \\
+Xufeng Duan, Zhaoqian Yao, Xinyu Zhou, Zihao Fu, et al., `Hengyuan Zhang`, Xuemei Tang, Ercong Nie, Zhenguang G Cai\\
+[[Paper]](https://www.preprints.org/frontend/manuscript/a14786d5a6978cc1256ff5f01e26b832/download_pub) | [[Code]](https://github.com/xufengduan/Awesome-Language-MI-Survey) | *Natural Language Processing, Interpretability in Multilingualism* | *CCF-B Conference*
 
 
 - <span style="background-color:rgba(2,34,141);color:white">ACL 2026</span>
@@ -282,7 +309,7 @@ Dawei Li, `Hengyuan Zhang`, Yanran Li, Shiping Yang\\
 - <span style="background-color:rgba(2,34,141);color:white">ACL 2023 BEA</span>
  **Assisting Language Learners: Automated Trans-Lingual Definition Generation via Contrastive Prompt Learning**\\
 `Hengyuan Zhang`, Dawei Li, Yanran Li, Chenming Shang, Chufan Shi, Yong Jiang\\
-[[Paper]](https://arxiv.org/abs/2306.06058) | [[Code]](https://github.com/rattlesnakey/Prompt-Contrastive-Def-Gen) | *Natural Language Processing, Education, Interpretability in Representation* | *CCF-A Conference*
+[[Paper]](https://arxiv.org/abs/2306.06058) | [[Code]](https://github.com/rattlesnakey/Prompt-Contrastive-Def-Gen) | *Natural Language Processing, Education, Interpretability in Representation* | *CCF-A Conference Workshop*
 
 
 
@@ -516,7 +543,7 @@ Cunliang Kong, Yujie Wang, Ruining Chong, Liner Yang, `Hengyuan Zhang`, Erhong 
     <img src="images/life6.jpg" alt="Life 6" style="width: 100%; border-radius: 8px; aspect-ratio: 1; object-fit: cover;" />
   </div>
   <div style="width: 22%; text-align: center;">
-    <img src="images/life7.jpg" alt="Life 7" style="width: 100%; border-radius: 8px; aspect-ratio: 1; object-fit: cover;" />
+    <img src="images/hollywood.jpg" alt="Life 7" style="width: 100%; border-radius: 8px; aspect-ratio: 1; object-fit: cover;" />
   </div>
   <div style="width: 22%; text-align: center;">
     <img src="images/life8_2.jpg" alt="Life 8" style="width: 100%; border-radius: 8px; aspect-ratio: 1; object-fit: cover;" />
