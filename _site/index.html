@@ -265,10 +265,10 @@
 </div>
 
 <div class="research-chip-row">
-  <span class="research-chip"><i class="fas fa-brain"></i> Reasoning &amp; Post-Training</span>
-  <span class="research-chip"><i class="fas fa-robot"></i> Agents &amp; Benchmarks</span>
-  <span class="research-chip"><i class="fas fa-microscope"></i> Mechanistic Interpretability</span>
-  <span class="research-chip"><i class="fas fa-gauge-high"></i> Model Efficiency &amp; Robustness</span>
+  <a class="research-chip" href="#cat-reasoning" target="_self"><i class="fas fa-brain"></i> Reasoning &amp; Post-Training</a>
+  <a class="research-chip" href="#cat-agents" target="_self"><i class="fas fa-robot"></i> Agents &amp; Benchmarks</a>
+  <a class="research-chip" href="#cat-mi" target="_self"><i class="fas fa-microscope"></i> Mechanistic Interpretability</a>
+  <a class="research-chip" href="#cat-efficient" target="_self"><i class="fas fa-gauge-high"></i> Model Efficiency &amp; Robustness</a>
 </div>
 
 <!-- [HKU NGai Lab](https://hku-ngai.github.io/) -->
@@ -939,19 +939,12 @@
   })();
 </script>
 
-<!-- Floating table of contents: handle appears after the hero, panel opens on hover -->
+<!-- Floating table of contents: always pinned to the right edge, panel opens on hover -->
 <script>
   (function () {
     var toc = document.getElementById('pageToc');
     var handle = document.getElementById('tocHandle');
     if (!toc) return;
-
-    function onScroll() {
-      if (window.pageYOffset > 420) { toc.classList.add('is-active'); }
-      else { toc.classList.remove('is-active'); toc.classList.remove('is-open'); }
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
 
     // click toggles, so it also works on touch devices where hover does not exist
     if (handle) {

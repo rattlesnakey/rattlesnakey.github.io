@@ -28,10 +28,10 @@ redirect_from:
 </div>
 
 <div class="research-chip-row">
-  <span class="research-chip"><i class="fas fa-brain"></i> Reasoning &amp; Post-Training</span>
-  <span class="research-chip"><i class="fas fa-robot"></i> Agents &amp; Benchmarks</span>
-  <span class="research-chip"><i class="fas fa-microscope"></i> Mechanistic Interpretability</span>
-  <span class="research-chip"><i class="fas fa-gauge-high"></i> Model Efficiency &amp; Robustness</span>
+  <a class="research-chip" href="#cat-reasoning" target="_self"><i class="fas fa-brain"></i> Reasoning &amp; Post-Training</a>
+  <a class="research-chip" href="#cat-agents" target="_self"><i class="fas fa-robot"></i> Agents &amp; Benchmarks</a>
+  <a class="research-chip" href="#cat-mi" target="_self"><i class="fas fa-microscope"></i> Mechanistic Interpretability</a>
+  <a class="research-chip" href="#cat-efficient" target="_self"><i class="fas fa-gauge-high"></i> Model Efficiency &amp; Robustness</a>
 </div>
 
 <!-- [HKU NGai Lab](https://hku-ngai.github.io/) -->

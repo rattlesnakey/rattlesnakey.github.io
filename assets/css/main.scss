@@ -153,8 +153,20 @@ h1 { scroll-margin-top: 4.5rem; }
   color: var(--accent-dark);
   font-size: .84rem;
   font-weight: 600;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: all .18s ease;
 
   i { font-size: .8rem; opacity: .85; }
+
+  &:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff !important;
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+    i { opacity: 1; }
+  }
 }
 
 /* ==========================================================================
@@ -166,11 +178,6 @@ h1 { scroll-margin-top: 4.5rem; }
   top: 50%;
   transform: translateY(-50%);
   z-index: 70;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity .25s ease, visibility .25s ease;
-
-  &.is-active { opacity: 1; visibility: visible; }
 
   @include breakpoint(max-width $large) { display: none; }
 }
