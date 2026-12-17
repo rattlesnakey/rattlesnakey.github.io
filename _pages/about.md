@@ -16,436 +16,567 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
+
+<div class="hero-intro" markdown="1">
 🤓 Hey folks! I am Hengyuan Zhang (张恒源 in Chinese), a second-year PhD student in the [Ngai Lab](https://hku-ngai.github.io/) at the University of Hong Kong. Before going to college, I grew up in Xiamen, a beautiful coastal city in China.
+
+📚 My research interests revolve around the application of **Natural Language Processing (NLP)** and **Data Mining** in specialized domains.
+
+🧐 I am particularly intrigued by the decision-making mechanisms integrated within models, eager to unravel their inner workings and enhance transparency. All in all, I aim to improve the **speciality** and **interpretability** of models, so as to make them more **powerful** and **trustworthy** in real-world applications.
+
+📮 I am keen on exploring opportunities for collaboration in research or projects 😊. Please do not hesitate to contact me at your convenience!
+</div>
+
+<div class="research-chip-row">
+  <span class="research-chip"><i class="fas fa-brain"></i> Reasoning &amp; Post-Training</span>
+  <span class="research-chip"><i class="fas fa-robot"></i> Agents &amp; Benchmarks</span>
+  <span class="research-chip"><i class="fas fa-microscope"></i> Mechanistic Interpretability</span>
+  <span class="research-chip"><i class="fas fa-gauge-high"></i> Model Efficiency &amp; Robustness</span>
+</div>
+
 <!-- [HKU NGai Lab](https://hku-ngai.github.io/) -->
 <!-- Currently, I am a master's student (3rd year) at Tsinghua University under the supervision of Prof. [Yong Jiang](https://www.semanticscholar.org/author/Yong-Jiang/101321464) and Prof. [Yujiu Yang](https://scholar.google.com/citations?user=4gH3sxsAAAAJ&hl=zh-CN).  -->
 <!-- Currently, I am a master's student (3rd year) at Tsinghua University. -->
  <!-- such as *Multilingualism*, *Education*, and *Cognitive Science*. -->
-📚 My research interests revolve around the application of **Natural Language Processing (NLP)** and **Data Mining** in specialized domains.
  <!-- I aim to approach these studies in an **interpretable** manner, seeking deeper insights into complex phenomena. -->
-
-🧐 I am particularly intrigued by the decision-making mechanisms integrated within models, eager to unravel their inner workings and enhance transparency.
-All in all, I aim to improve the **speciality** and **interpretability** of models, so as to make them more **powerful** and **trustworthy** in real-world applications.
-
 <!-- Looking ahead, I am exploring the possibility of **enrolling in a Ph.D. program for the Fall of 2025**.  -->
-📮 I am keen on exploring opportunities for collaboration in research or projects 😊. Please do not hesitate to contact me at your convenience!
 
 
 <span class='anchor' id='-pub'></span>
 
-<!-- # 📚 Preprint -->
-
-
-
 # 📝 Publications
-<!-- \* denotes equal contribution -->
 
-<!-- MI 2026 Survey -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Computer Science Review 2026</div><img src='images/survey.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in Large Language Models** 
-
-`Hengyuan Zhang`, Zhihao Zhang, Mingyang Wang, et al., Sophia Ananiadou, Tao Gui, Ruobing Xie, Hayden Kwok-Hay So, Hinrich Schütze, Xuanjing Huang, Qi Zhang, Ngai Wong
-
-[[Paper]](https://arxiv.org/pdf/2601.14004) | [[Code]](https://github.com/rattlesnakey/Awesome-Actionable-MI-Survey) | [机器之心](https://mp.weixin.qq.com/s/Nrd-hpkkN9HT6cfickVY0Q) | *Natural Language Processing, Actionable Mechanistic Interpretability* | *JCR Q1 Journal (IF: 12.7)*
-
-- This paper presents a practical survey that reframes mechanistic interpretability under a unified “Locate, Steer, and Improve” pipeline, systematically transforming MI from an observational analysis into an actionable framework for model intervention and improvement.
-
+<div class="toc" id="pageToc">
+  <button class="toc-handle" type="button" id="tocHandle" aria-label="Toggle table of contents"><i class="fas fa-list-ul" aria-hidden="true"></i></button>
+  <nav class="toc-panel" aria-label="Table of contents">
+    <div class="toc-title"><i class="fas fa-compass"></i> Contents</div>
+    <a class="toc-link toc-link--section" href="#about-me" target="_self">About Me</a>
+    <a class="toc-link toc-link--section" href="#-pub" target="_self">Publications</a>
+    <div class="toc-sub">
+      <a class="toc-link" href="#cat-reasoning" target="_self"><span>Reasoning &amp; Post-Training</span><span class="toc-num">7</span></a>
+      <a class="toc-link" href="#cat-mi" target="_self"><span>Mechanistic Interpretability</span><span class="toc-num">6</span></a>
+      <a class="toc-link" href="#cat-agents" target="_self"><span>Agents &amp; Benchmarks</span><span class="toc-num">3</span></a>
+      <a class="toc-link" href="#cat-efficient" target="_self"><span>Efficiency &amp; Robustness</span><span class="toc-num">6</span></a>
+      <a class="toc-link" href="#cat-app" target="_self"><span>NLP Applications</span><span class="toc-num">5</span></a>
+    </div>
+    <a class="toc-link toc-link--section" href="#-intern" target="_self">Internships</a>
+    <a class="toc-link toc-link--section" href="#-honor" target="_self">Honors &amp; Awards</a>
+    <a class="toc-link toc-link--section" href="#-miscellaneous" target="_self">Miscellaneous</a>
+  </nav>
 </div>
-</div>
 
 
-
-<!-- Preprint AS 2026 Survey -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/AS-Survey.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**Attention Sink in Transformers: A Survey on Utilization, Interpretation, and Mitigation** 
-
-Zunhai Su, `Hengyuan Zhang`, et al., Jing Xiong, Hui Shen, Chaofan Tao, Taiqiang Wu, Zhongwei Wan, Yulei Qian, Yuchen Xie, Ngai Wong
-
-[[Paper]](https://arxiv.org/pdf/2604.10098) | [[Code]](https://github.com/ZunhaiSu/Awesome-Attention-Sink) | [机器之心](https://mp.weixin.qq.com/s/lu8qvvJujGShtM7eHLeyBA) | *Natural Language Processing, Attention Sink Interpretability* | *Journal Preprint*
-
-- This paper presents the first comprehensive survey on Attention Sink (AS) in Transformers, systematically organizing existing research along three core dimensions—Fundamental Utilization, Mechanistic Interpretation, and Strategic Mitigation.
-
-</div>
+<!-- =====================================================================
+     Category 1 — Reasoning & Post-Training
+     ===================================================================== -->
+<span class='anchor' id='cat-reasoning'></span>
+<div class="pub-cat-head">
+  <i class="fas fa-brain pub-cat-icon"></i>
+  <span class="pub-cat-title">Reasoning &amp; Post-Training</span>
+  <span class="pub-cat-desc">Efficient reasoning, RL with verifiable rewards, data synthesis, and alignment.</span>
 </div>
 
 <!-- Preprint 2026 SPS -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/SPS.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**Efficient Reasoning Exploration via State-Conditioned Latent Steering with Progress Guidance** 
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">Preprint 2026</div><img src='images/SPS.png' alt="SPS" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">Efficient Reasoning Exploration via State-Conditioned Latent Steering with Progress Guidance</span>
+<div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Chenming Shang, Zunhai Su, Xiao Liang, Jing Xiong, Dawei Li, Shiping Yang, Kailai Yang, Ruobing Xie, Hayden Kwok-Hay So, Ngai Wong</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2609.24066"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/rattlesnakey/SPS"><i class="fas fa-code"></i> Code</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Efficient Reasoning</span><span class="pub-tag">Latent Steering</span><span class="pub-tag pub-tag--rank">Conference Preprint</span></div>
+<div class="pub-note">This paper proposes SPS, a training-free latent steering framework for guiding model reasoning toward meaningful progress, increasing the chance of finding a correct solution with fewer rollouts.</div>
+</div>
+</div>
 
-`Hengyuan Zhang`, Chenming Shang, Zunhai Su, Xiao Liang, Jing Xiong, Dawei Li, Shiping Yang, Kailai Yang, Ruobing Xie, Hayden Kwok-Hay So, Ngai Wong
+<!-- ACL 2026 PerSyn -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">ACL 2026 (Oral⭐, Best Paper Candidate)</div><img src='images/PerSyn.png' alt="PerSyn" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">Find Your Optimal Teacher: Personalized Data Synthesis via Router-Guided Multi-Teacher Distillation</span>
+<div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Shiping Yang, Xiao Liang, et al., Chaofan Tao, Jing Xiong, Hayden Kwok-Hay So, Ruobing Xie, Angel X. Chang, Ngai Wong</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2510.10925"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/rattlesnakey/PerSyn"><i class="fas fa-code"></i> Code</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Data Synthesis</span><span class="pub-tag">Distillation</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+<div class="pub-note">This paper proposes PerSyn, a novel data synthesis strategy that operates under a new "Route then Generate" paradigm to create data tailored to each student model, enabling it to learn more effectively.</div>
+</div>
+</div>
 
-[[Paper]](https://arxiv.org/pdf/2609.24066) | [[Code]](https://github.com/rattlesnakey/SPS) | *Natural Language Processing, Efficient Reasoning* | *Conference Preprint*
+<details class="pub-more">
+  <summary><i class="fas fa-chevron-down pub-more-icon"></i> Show 5 more co-authored works</summary>
+  <div class="pub-more-body">
 
-- This paper proposes SPS, a training-free latent steering framework for guiding model reasoning toward meaningful progress, increasing the chance of finding a correct solution with fewer rollouts.
+<div class="pub-item">
+  <span class="venue venue--a">ACL 2026</span>
+  <span class="pub-title">Training LLMs for Divide-and-Conquer Reasoning Elevates Test-Time Scalability</span>
+  <div class="pub-authors">Xiao Liang, Zhong-Zhi Li, Zhenghao Lin, <span class="me">Hengyuan Zhang</span>, Yelong Shen, Kai-Wei Chang, Ying Nian Wu, Yeyun Gong, Weizhu Chen</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2602.02477"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/MasterVito/DAC-RL"><i class="fas fa-code"></i> Code</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Reasoning Enhancement</span><span class="pub-tag">Test-Time Scaling</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+</div>
 
+<div class="pub-item">
+  <span class="venue venue--a">NeurIPS 2025</span>
+  <span class="pub-title">SwS: Self-aware Weakness-driven Problem Synthesis in Reinforcement Learning for LLM Reasoning</span>
+  <div class="pub-authors">Xiao Liang, Zhong-Zhi Li, Yeyun Gong, Yang Wang, <span class="me">Hengyuan Zhang</span>, Yelong Shen, Ying Nian Wu, Weizhu Chen</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2506.08989"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/MasterVito/SwS"><i class="fas fa-code"></i> Code</a>
+    <a class="pub-link" href="https://MasterVito.github.io/SwS/"><i class="fas fa-globe"></i> Project</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">RLVR</span><span class="pub-tag">Data Synthesis</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+</div>
+
+<div class="pub-item">
+  <span class="venue venue--a">ACL 2025</span>
+  <span class="pub-title">Chain-of-Reasoning: Towards Unified Mathematical Reasoning in Large Language Models via a Multi-Paradigm Perspective</span>
+  <div class="pub-authors">Yiyao Yu, Yuxiang Zhang, Dongdong Zhang, Xiao Liang, <span class="me">Hengyuan Zhang</span>, et al., Yujiu Yang, Furu Wei</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2501.11110"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/microsoft/CoR"><i class="fas fa-code"></i> Code</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Mathematical Reasoning</span><span class="pub-tag">Multi-Paradigm</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+</div>
+
+<div class="pub-item">
+  <span class="venue venue--preprint">Preprint 2026</span>
+  <span class="pub-title">MMFormalizer: Multimodal Autoformalization in the Wild</span>
+  <div class="pub-authors">Jing Xiong, Qi Han, Yunta Hsieh, Hui Shen, et al., <span class="me">Hengyuan Zhang</span>, Taiqiang Wu, Haochen Wang, Zhongwei Wan, Lingpeng Kong, Ngai Wong</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2601.03017"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://MMFormalizer.github.io/"><i class="fas fa-globe"></i> Project</a>
+    <a class="pub-link" href="https://huggingface.co/datasets/menik1126/PhyX-AF"><i class="fas fa-database"></i> Dataset</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Multimodal</span><span class="pub-tag">Autoformalization</span><span class="pub-tag">Formal Reasoning</span><span class="pub-tag pub-tag--rank">Conference Preprint</span></div>
+</div>
+
+<div class="pub-item">
+  <span class="venue venue--b">NAACL 2025</span>
+  <span class="pub-title">BPO: Towards Balanced Preference Optimization between Knowledge Breadth and Depth in Alignment</span>
+  <div class="pub-authors">Sizhe Wang, Yongqi Tong, <span class="me">Hengyuan Zhang</span>, Dawei Li, Xin Zhang, Tianlong Chen</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2411.10914"><i class="fas fa-file-pdf"></i> Paper</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Alignment</span><span class="pub-tag">Preference Optimization</span><span class="pub-tag pub-tag--rank">CCF-B Conference</span></div>
+</div>
+
+  </div>
+</details>
+
+
+<!-- =====================================================================
+     Category 2 — Mechanistic Interpretability
+     ===================================================================== -->
+<span class='anchor' id='cat-mi'></span>
+<div class="pub-cat-head">
+  <i class="fas fa-microscope pub-cat-icon"></i>
+  <span class="pub-cat-title">Mechanistic Interpretability</span>
+  <span class="pub-cat-desc">Locating, steering and improving internal mechanisms of large language models.</span>
+</div>
+
+<!-- MI 2026 Survey -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">Computer Science Review 2026</div><img src='images/survey.png' alt="survey" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in Large Language Models</span>
+<div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Zhihao Zhang, Mingyang Wang, et al., Sophia Ananiadou, Tao Gui, Ruobing Xie, Hayden Kwok-Hay So, Hinrich Schütze, Xuanjing Huang, Qi Zhang, Ngai Wong</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2601.14004"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/rattlesnakey/Awesome-Actionable-MI-Survey"><i class="fas fa-code"></i> Code</a>
+  <a class="pub-link" href="https://mp.weixin.qq.com/s/Nrd-hpkkN9HT6cfickVY0Q"><i class="fas fa-newspaper"></i> 机器之心</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Actionable Mechanistic Interpretability</span><span class="pub-tag">Survey</span><span class="pub-tag pub-tag--rank">JCR Q1 Journal (IF: 12.7)</span></div>
+<div class="pub-note">This paper presents a practical survey that reframes mechanistic interpretability under a unified "Locate, Steer, and Improve" pipeline, systematically transforming MI from an observational analysis into an actionable framework for model intervention and improvement.</div>
+</div>
+</div>
+
+<!-- Preprint AS 2026 Survey -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">Preprint 2026</div><img src='images/AS-Survey.png' alt="AS-Survey" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">Attention Sink in Transformers: A Survey on Utilization, Interpretation, and Mitigation</span>
+<div class="pub-authors">Zunhai Su, <span class="me">Hengyuan Zhang</span>, et al., Jing Xiong, Hui Shen, Chaofan Tao, Taiqiang Wu, Zhongwei Wan, Yulei Qian, Yuchen Xie, Ngai Wong</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2604.10098"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/ZunhaiSu/Awesome-Attention-Sink"><i class="fas fa-code"></i> Code</a>
+  <a class="pub-link" href="https://mp.weixin.qq.com/s/lu8qvvJujGShtM7eHLeyBA"><i class="fas fa-newspaper"></i> 机器之心</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Attention Sink</span><span class="pub-tag">Interpretability</span><span class="pub-tag">Survey</span><span class="pub-tag pub-tag--rank">Journal Preprint</span></div>
+<div class="pub-note">This paper presents the first comprehensive survey on Attention Sink (AS) in Transformers, systematically organizing existing research along three core dimensions—Fundamental Utilization, Mechanistic Interpretation, and Strategic Mitigation.</div>
+</div>
+</div>
+
+<details class="pub-more">
+  <summary><i class="fas fa-chevron-down pub-more-icon"></i> Show 4 more co-authored works</summary>
+  <div class="pub-more-body">
+
+<div class="pub-item">
+  <span class="venue venue--a">ICLR 2027</span>
+  <span class="pub-title">Massive Activations in Hybrid Linear Attention Large Language Models: Pre-Attention Spikes and Inter-Spike Plateaus</span>
+  <div class="pub-authors">Zunhai Su, Bohan Sun, Xialie Zhuang, et al., <span class="me">Hengyuan Zhang</span>, Zhongzhu Zhou, Tiantian Zhang, Ngai Wong, Chuan-Wei Kuo</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2608.12149"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/StartLuxLabs/Massive-Activations-HLA"><i class="fas fa-code"></i> Code</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Massive Activations</span><span class="pub-tag">Hybrid Linear Attention</span><span class="pub-tag">Model Quantization</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+</div>
+
+<div class="pub-item">
+  <span class="venue venue--b">EMNLP 2026</span>
+  <span class="pub-title">Mechanistic Interpretability for Understanding Language Abilities in Large Language Models: A Survey</span>
+  <div class="pub-authors">Xufeng Duan, Zhaoqian Yao, Xinyu Zhou, Zihao Fu, et al., <span class="me">Hengyuan Zhang</span>, Xuemei Tang, Ercong Nie, Zhenguang G Cai</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://www.preprints.org/frontend/manuscript/a14786d5a6978cc1256ff5f01e26b832/download_pub"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/xufengduan/Awesome-Language-MI-Survey"><i class="fas fa-code"></i> Code</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Interpretability in Multilingualism</span><span class="pub-tag">Survey</span><span class="pub-tag pub-tag--rank">CCF-B Conference</span></div>
+</div>
+
+<div class="pub-item">
+  <span class="venue venue--b">CogSci 2024</span>
+  <span class="pub-title">Understanding Multimodal Deep Neural Networks: A Concept Selection View</span>
+  <div class="pub-authors">Chenming Shang, <span class="me">Hengyuan Zhang</span>, Hao Wen, Yujiu Yang</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2404.08964.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/HelloSCM/Concept_Selection"><i class="fas fa-code"></i> Code</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Concept Bottleneck</span><span class="pub-tag">Cognitive Science</span><span class="pub-tag">Interpretability in Prediction</span><span class="pub-tag pub-tag--rank">CCF-B Conference</span></div>
+</div>
+
+<div class="pub-item">
+  <span class="venue venue--a">CVPR 2024</span>
+  <span class="pub-title">Incremental Residual Concept Bottleneck Model</span>
+  <div class="pub-authors">Chenming Shang, Shiji Zhou, <span class="me">Hengyuan Zhang</span>, Yujiu Yang, Xinzhe Ni, Yuwang Wang</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2404.08978.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/HelloSCM/Res-CBM"><i class="fas fa-code"></i> Code</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Concept Bottleneck</span><span class="pub-tag">Interpretability in Prediction</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+</div>
+
+  </div>
+</details>
+
+
+<!-- =====================================================================
+     Category 3 — Agents & Benchmarks
+     ===================================================================== -->
+<span class='anchor' id='cat-agents'></span>
+<div class="pub-cat-head">
+  <i class="fas fa-robot pub-cat-icon"></i>
+  <span class="pub-cat-title">Agents &amp; Benchmarks</span>
+  <span class="pub-cat-desc">Evaluating coding and computer-using agents in live, long-horizon, real-world environments.</span>
+</div>
+
+<!-- NeurIPS 2026 OS-Omni -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">NeurIPS 2026</div><img src='images/Os-omini.png' alt="OS-Omni" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms</span>
+<div class="pub-authors">Hui Shen, Yunta Hsieh, Jianing Ma, et al., <span class="me">Hengyuan Zhang</span>, Zunhai Su, Kanzhi Cheng, Dehan Kong, et al., Mi Zhang, Ping Luo, Wenhu Chen, Ngai Wong</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2611.34232"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/OS-Copilot/OS-Omni"><i class="fas fa-code"></i> Code</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Computer-Using Agents</span><span class="pub-tag">Cross-Platform Benchmark</span><span class="pub-tag">Long-Horizon Workflows</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+<div class="pub-note">OS-Omni is a live cross-platform benchmark covering Windows, Ubuntu, macOS, iOS, Android and Web. Human studies show tasks need 67.5 interaction steps on average; the strongest agent reaches 68.5% success, still 8.8 points behind the human reference, and trails humans by more than 25 points on iOS and macOS.</div>
+</div>
+</div>
+
+<!-- Preprint 2026 GameSWE -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">Preprint 2026</div><img src='images/GameSWE.png' alt="GameSWE" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">GameSWE: Evaluating Coding Agents in Live Game Runtimes</span>
+<div class="pub-authors">Hui Shen, Zhihan Liu, Xingzhi Li, et al., <span class="me">Hengyuan Zhang</span>, Zunhai Su, Jing Xiong, Chaofan Tao, et al., Ngai Wong, Mi Zhang, Zhaoran Wang</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2611.39516"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/Touchstone-AI-Lab/Game-SWE"><i class="fas fa-code"></i> Code</a>
+  <a class="pub-link" href="https://touchstone-ai-lab.github.io/bench/game-swe/"><i class="fas fa-globe"></i> Project</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Coding Agents</span><span class="pub-tag">Software Engineering Benchmark</span><span class="pub-tag">Live Runtime Evaluation</span><span class="pub-tag pub-tag--rank">Conference Preprint</span></div>
+<div class="pub-note">GameSWE builds 150 repair and construction tasks from open-source mods across 12 games and 5 languages, graded by fail-to-pass and pass-to-pass tests executed inside the live runtime. The best agent resolves 69.0% of tasks, and 70.0% of unresolved attempts end with the agent believing its work is complete.</div>
+</div>
+</div>
+
+<!-- EMNLP 2025 TreeReview -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">EMNLP 2025</div><img src='images/TreeReview.png' alt="TreeReview" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">TreeReview: A Dynamic Tree of Questions Framework for Deep and Efficient LLM-based Scientific Peer Review</span>
+<div class="pub-authors">Yuan Chang, Ziyue Li, <span class="me">Hengyuan Zhang</span>, Yuanbo Kong, Yanru Wu, Zhijiang Guo, Ngai Wong</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2506.07642"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/YuanChang98/tree-review"><i class="fas fa-code"></i> Code</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">LLM Agent Application</span><span class="pub-tag">Scientific Peer Review</span><span class="pub-tag pub-tag--rank">CCF-B Conference</span></div>
 </div>
 </div>
 
 
-<!-- Preprint 2026 NSDS -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/NSDS.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**Beyond Outliers: A Data-Free Layer-wise Mixed-Precision Quantization Approach Driven by Numerical and Structural Dual-Sensitivity** 
+<!-- =====================================================================
+     Category 4 — Model Adaptation, Efficiency & Robustness
+     ===================================================================== -->
+<span class='anchor' id='cat-efficient'></span>
+<div class="pub-cat-head">
+  <i class="fas fa-gauge-high pub-cat-icon"></i>
+  <span class="pub-cat-title">Model Adaptation, Efficiency &amp; Robustness</span>
+  <span class="pub-cat-desc">Fine-tuning, parameter-efficient adaptation, quantization, and reliability under distribution shift.</span>
+</div>
 
-`Hengyuan Zhang`, Xinrong Chen, Zunhai Su, Xiao Liang, et al., Wei Zhang, Ruobing Xie, Lei Jiang, Hayden Kwok-Hay So, Ngai Wong
-
-[[Paper]](https://arxiv.org/pdf/2603.17354) | [[Code]](https://github.com/rattlesnakey/NSDS) | *Natural Language Processing, Interpretability in Quantization* | *CCF-B Conference*
-
-- This paper proposes NSDS, a data-free layer-wise mixed-precision quantization approach that leverages the dual-sensitivity of numerical and structural features to guide the bit allocation process.
-
+<!-- EMNLP 2026 NSDS -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">EMNLP 2026</div><img src='images/NSDS.png' alt="NSDS" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">Beyond Outliers: A Data-Free Layer-wise Mixed-Precision Quantization Approach Driven by Numerical and Structural Dual-Sensitivity</span>
+<div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Xinrong Chen, Zunhai Su, Xiao Liang, et al., Wei Zhang, Ruobing Xie, Lei Jiang, Hayden Kwok-Hay So, Ngai Wong</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2603.17354"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/rattlesnakey/NSDS"><i class="fas fa-code"></i> Code</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Model Quantization</span><span class="pub-tag">Data-Free</span><span class="pub-tag">Interpretability in Quantization</span><span class="pub-tag pub-tag--rank">CCF-B Conference</span></div>
+<div class="pub-note">This paper proposes NSDS, a data-free layer-wise mixed-precision quantization approach that leverages the dual-sensitivity of numerical and structural features to guide the bit allocation process.</div>
 </div>
 </div>
 
-
-
-<!-- ACL 2025 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2026 (Oral⭐, Nominated for Best Paper Candidate)</div><img src='images/PerSyn.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**Find Your Optimal Teacher: Personalized Data Synthesis via Router-Guided Multi-Teacher Distillation** 
-
-`Hengyuan Zhang`, Shiping Yang, Xiao Liang, et al., Chaofan Tao, Jing Xiong, Hayden Kwok-Hay So, Ruobing Xie, Angel X. Chang, Ngai Wong
-
-[[Paper]](https://arxiv.org/pdf/2510.10925) | [[Code]](https://github.com/rattlesnakey/PerSyn) | *Natural Language Processing, Interpretability in Data Synthesis* | *CCF-A Conference*
-
-- This paper proposes PerSyn, a novel data synthesis strategy that operates under a new "Route then Generate" paradigm to create data tailored to each student model, enabling it to learn more effectively.
-
+<!-- ACL 2025 ShifCon -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">ACL 2025</div><img src='images/ShifCon.png' alt="ShifCon" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">ShifCon: Enhancing Non-Dominant Language Capabilities with a Shift-based Contrastive Framework</span>
+<div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Chenming Shang, Sizhe Wang, Dongdong Zhang, Feng Yao, Renliang Sun, Yiyao Yu, Yujiu Yang, Furu Wei</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2410.19453"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/rattlesnakey/ShifCon"><i class="fas fa-code"></i> Code</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Multilingualism</span><span class="pub-tag">Contrastive Learning</span><span class="pub-tag">Interpretability in Multilingualism</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+<div class="pub-note">This paper aims to enhance the performance of non-dominant languages by projecting their representations into the dominant language space. We pinpoint the optimal layer area for shifting representations via a subspace distance metric. <span style="color:#c0392b">(OpenReview Score: [4, 4, 4.5])</span></div>
 </div>
 </div>
 
-
-<!-- ACL 2025 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2025</div><img src='images/ShifCon.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**ShifCon: Enhancing Non-Dominant Language Capabilities with a Shift-based Contrastive Framework** 
-
-`Hengyuan Zhang`, Chenming Shang, Sizhe Wang, Dongdong Zhang, Feng Yao, Renliang Sun, Yiyao Yu, Yujiu Yang, Furu Wei 
-
-[[Paper]](https://arxiv.org/pdf/2410.19453) | [[Code]](https://github.com/rattlesnakey/ShifCon) | *Natural Language Processing, Interpretability in Multilingualism* | *CCF-A Conference*
-
-- This paper aims to enhance the performance of non-dominant languages by projecting their representations into the dominant language space. We pinpoint the optimal layer area for shifting representations via a subspace distance metric. <span style="color:red">(OpenReview Score: [4, 4, 4.5])</span>
-
+<!-- EMNLP 2025 GuiLoMo -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">EMNLP 2025</div><img src='images/GuiLoMo.jpg' alt="GuiLoMo" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">GuiLoMo: Allocating Expert Number and Rank for LoRA-MoE via Bilevel Optimization with GuidedSelection Vectors</span>
+<div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Xinrong Chen, Xiao Liang, Ziyue Li, et al., Ngai Wong</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2506.14646"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/Liar406/Gui-LoMo"><i class="fas fa-code"></i> Code</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">LoRA-MoE</span><span class="pub-tag">Parameter-Efficient Training</span><span class="pub-tag">Interpretability in Efficient Training</span><span class="pub-tag pub-tag--rank">CCF-B Conference</span></div>
+<div class="pub-note">This paper introduces a fine-grained strategy, i.e., GuiLoMo, for jointly allocating optimal layer-wise expert numbers and ranks in LoRA-MoE based on bilevel optimization with GuidedSelection vectors.</div>
 </div>
 </div>
 
-<!-- EMNLP 2025 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2025</div><img src='images/GuiLoMo.jpg' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**GuiLoMo: Allocating Expert Number and Rank for LoRA-MoE via Bilevel Optimization with GuidedSelection Vectors** 
-
-`Hengyuan Zhang`, Xinrong Chen, Xiao Liang, Ziyue Li, et al., Ngai Wong
-
-[[Paper]](https://arxiv.org/pdf/2506.14646?) | [[Code]](https://github.com/Liar406/Gui-LoMo) | *Natural Language Processing, Interpretability in Efficient Training* | *CCF-B Conference*
-
-- This paper introduces a fine-grained strategy, i.e., GuiLoMo, for jointly allocating optimal layer-wise expert numbers and ranks in LoRA-MoE based on bilevel optimization with GuidedSelection vectors.
-
+<!-- ACL 2024 CoFiTune -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">ACL 2024</div><img src='images/CoFiTune.png' alt="CoFiTune" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">Balancing Speciality and Versatility: A Coarse to Fine Framework for Mitigating Catastrophic Forgetting in Large Language Models</span>
+<div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Yanru Wu, Dawei Li, Zacc Yang, Rui Zhao, Yong Jiang, Fei Tan</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2404.10306.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/rattlesnakey/CoFiTune"><i class="fas fa-code"></i> Code</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Catastrophic Forgetting</span><span class="pub-tag">Fine-tuning</span><span class="pub-tag">Interpretability in Knowledge Management</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+<div class="pub-note">This paper introduces a Coarse-to-Fine Fine-tuning framework (<em>CoFiTune</em>) that strikes a delicate balance between speciality and versatility. It pinpoints and updates specific modules that are crucial for speciality, while keeping other parameters frozen.</div>
 </div>
 </div>
 
+<details class="pub-more">
+  <summary><i class="fas fa-chevron-down pub-more-icon"></i> Show 2 more co-authored works</summary>
+  <div class="pub-more-body">
 
-<!-- ACL 2024 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2024</div><img src='images/CoFiTune.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**Balancing Speciality and Versatility: A Coarse to Fine Framework for Mitigating Catastrophic Forgetting in Large Language Models**
+<div class="pub-item">
+  <span class="venue venue--a">CVPR 2026</span>
+  <span class="pub-title">Residual Decoding: Mitigating Hallucinations in Large Vision-Language Models via History-Aware Residual Guidance</span>
+  <div class="pub-authors">Xinrong Chen, Xu Chu, Yingmin Qiu, <span class="me">Hengyuan Zhang</span>, Jing Xiong, et al., Hayden Kwok-Hay So, Ngai Wong</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2602.01047"><i class="fas fa-file-pdf"></i> Paper</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Multimodal</span><span class="pub-tag">Hallucination Mitigation</span><span class="pub-tag">Training-Free Decoding</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+</div>
 
-`Hengyuan Zhang`, Yanru Wu, Dawei Li, Zacc Yang, Rui Zhao, Yong Jiang, Fei Tan
-<!-- `Hengyuan Zhang`, et al -->
+<div class="pub-item">
+  <span class="venue venue--a">ACL 2026</span>
+  <span class="pub-title">Quantifying the Robustness of Retrieval-Augmented Language Models Against Spurious Features in Grounding Data</span>
+  <div class="pub-authors">Shiping Yang, Jie Wu, Wenbiao Ding, et al., <span class="me">Hengyuan Zhang</span>, Dongmei Zhang</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2503.05587"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/maybenotime/RAG-SpuriousFeatures"><i class="fas fa-code"></i> Code</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">RAG Robustness</span><span class="pub-tag">Spurious Features</span><span class="pub-tag">Phenomenon Analysis</span><span class="pub-tag pub-tag--rank">CCF-A Conference</span></div>
+</div>
 
-[[Paper]](https://arxiv.org/pdf/2404.10306.pdf) | [[Code]](https://github.com/rattlesnakey/CoFiTune) | *Natural Language Processing, Interpretability in Knowledge Management* | *CCF-A Conference*
+  </div>
+</details>
 
-- This paper introduces a Coarse-to-Fine Fine-tuning framework (*CoFiTune*) that strikes a delicate balance between speciality and versatility. It pinpoints and updates specific modules that are crucial for speciality, while keeping other parameters frozen.
+
+<!-- =====================================================================
+     Category 5 — NLP Applications & Knowledge Mining
+     ===================================================================== -->
+<span class='anchor' id='cat-app'></span>
+<div class="pub-cat-head">
+  <i class="fas fa-graduation-cap pub-cat-icon"></i>
+  <span class="pub-cat-title">NLP Applications &amp; Knowledge Mining</span>
+  <span class="pub-cat-desc">Education technology, knowledge tracing, and definition generation.</span>
+</div>
+
+<!-- TKDD Q-MCKT -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">TKDD 2024</div><img src='images/Q-MCKT.png' alt="Q-MCKT" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">A Question-centric Multi-experts Contrastive Learning Framework for Improving the Accuracy and Interpretability of Deep Sequential Knowledge Tracing Models</span>
+<div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Zitao Liu, Chenming Shang, Dawei Li, Yong Jiang</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2403.07322.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://github.com/rattlesnakey/Q-MCKT"><i class="fas fa-code"></i> Code</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Data Mining</span><span class="pub-tag">Knowledge Tracing</span><span class="pub-tag">Interpretability in Education Recommendation</span><span class="pub-tag pub-tag--rank">JCR Q1 Journal</span></div>
+<div class="pub-note">This paper proposes Q-MCKT framework, which utilizes an item response theory-based prediction layer to generate interpretable prediction results by simultaneously modeling knowledge acquisition and question difficulty.</div>
 </div>
 </div>
 
-<!-- TKDD -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TKDD 2024</div><img src='images/Q-MCKT.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**A Question-centric Multi-experts Contrastive Learning Framework for Improving the Accuracy and Interpretability of Deep Sequential Knowledge Tracing Models**
-
-`Hengyuan Zhang`, Zitao Liu, Chenming Shang, Dawei Li, Yong Jiang
-
-[[Paper]](https://arxiv.org/pdf/2403.07322.pdf) | [[Code]](https://github.com/rattlesnakey/Q-MCKT) | *Data Mining, Interpretability in Education Recommendation* | *JCR Q1 Journal*
-
-- This paper proposes Q-MCKT framework, which utilizes an item response theory-based prediction layer to generate interpretable prediction results by simultaneously modeling knowledge acquisition and question difficulty.
+<!-- Preprint 2024 LoReKT -->
+<div class='paper-box'><div class='paper-box-image'><div class="thumb"><div class="badge">Preprint 2024</div><img src='images/LoReKT.png' alt="LoReKT" width="100%"></div></div>
+<div class='paper-box-text'>
+<span class="pub-title">Improving Low-Resource Knowledge Tracing Tasks by Supervised Pre-training and Importance Mechanism Fine-tuning</span>
+<div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Zitao Liu, Shuyan Huang, Chenming Shang, Bojun Zhan, Yong Jiang</div>
+<div class="pub-links">
+  <a class="pub-link" href="https://arxiv.org/pdf/2403.06725.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
+  <a class="pub-link" href="https://anonymous.4open.science/r/LoReKT-C619/README.md"><i class="fas fa-code"></i> Code</a>
+</div>
+<div class="pub-tags"><span class="pub-tag">Knowledge Tracing</span><span class="pub-tag">Education Recommendation</span><span class="pub-tag pub-tag--rank">Journal Preprint</span></div>
 </div>
 </div>
 
+<details class="pub-more">
+  <summary><i class="fas fa-chevron-down pub-more-icon"></i> Show 3 more co-authored works</summary>
+  <div class="pub-more-body">
 
-- <span style="background-color:rgba(2,34,141);color:white">Preprint 2026</span>
- **Massive Activations in Hybrid Linear Attention Large Language Models: Pre-Attention Spikes and Inter-Spike Plateaus** \\
-Zunhai Su, Bohan Sun, Xialie Zhuang, et al., `Hengyuan Zhang`, Zhongzhu Zhou, Tiantian Zhang, Ngai Wong, Chuan-Wei Kuo\\
-[[Paper]](https://arxiv.org/pdf/2608.12149) | [[Code]](https://github.com/StartLuxLabs/Massive-Activations-HLA) | *Natural Language Processing, Model Quantization* | *Conference Preprint*
+<div class="pub-item">
+  <span class="venue venue--b">EMNLP 2023</span>
+  <span class="pub-title">Multi-level Contrastive Learning for Script-based Character Understanding</span>
+  <div class="pub-authors">Dawei Li, <span class="me">Hengyuan Zhang</span>, Yanran Li, Shiping Yang</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/pdf/2310.13231v1.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/David-Li0406/Script-based-Character-Understanding"><i class="fas fa-code"></i> Code</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Contrastive Learning</span><span class="pub-tag">Cognitive Science</span><span class="pub-tag pub-tag--rank">CCF-B Conference</span></div>
+</div>
 
+<div class="pub-item">
+  <span class="venue venue--workshop">ACL 2023 BEA</span>
+  <span class="pub-title">Assisting Language Learners: Automated Trans-Lingual Definition Generation via Contrastive Prompt Learning</span>
+  <div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Dawei Li, Yanran Li, Chenming Shang, Chufan Shi, Yong Jiang</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/abs/2306.06058"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/rattlesnakey/Prompt-Contrastive-Def-Gen"><i class="fas fa-code"></i> Code</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Education</span><span class="pub-tag">Definition Generation</span><span class="pub-tag">Interpretability in Representation</span><span class="pub-tag pub-tag--rank">CCF-A Conference Workshop</span></div>
+</div>
 
-- <span style="background-color:rgba(2,34,141);color:white">EMNLP 2026</span>
- **Mechanistic Interpretability for Understanding Language Abilities in Large Language Models: A Survey** \\
-Xufeng Duan, Zhaoqian Yao, Xinyu Zhou, Zihao Fu, et al., `Hengyuan Zhang`, Xuemei Tang, Ercong Nie, Zhenguang G Cai\\
-[[Paper]](https://www.preprints.org/frontend/manuscript/a14786d5a6978cc1256ff5f01e26b832/download_pub) | [[Code]](https://github.com/xufengduan/Awesome-Language-MI-Survey) | *Natural Language Processing, Interpretability in Multilingualism* | *CCF-B Conference*
+<div class="pub-item">
+  <span class="venue venue--b">AACL 2022</span><span class="venue--note">(Oral)</span>
+  <span class="pub-title">Fine-grained Contrastive Learning for Definition Generation</span>
+  <div class="pub-authors"><span class="me">Hengyuan Zhang</span>, Dawei Li, Shiping Yang, Yanran Li</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://arxiv.org/abs/2210.00543"><i class="fas fa-file-pdf"></i> Paper</a>
+    <a class="pub-link" href="https://github.com/rattlesnakey/Definition-Gneration-Contrastive"><i class="fas fa-code"></i> Code</a>
+  </div>
+  <div class="pub-tags"><span class="pub-tag">Education</span><span class="pub-tag">Definition Generation</span><span class="pub-tag">Interpretability in Representation</span><span class="pub-tag pub-tag--rank">Conference</span></div>
+</div>
 
-
-- <span style="background-color:rgba(2,34,141);color:white">ACL 2026</span>
- **Training LLMs for Divide-and-Conquer Reasoning Elevates Test-Time Scalability** \\
-Xiao Liang, Zhong-Zhi Li, Zhenghao Lin, `Hengyuan Zhang`, Yelong Shen, Kai-Wei Chang, Ying Nian Wu, Yeyun Gong, Weizhu Chen\\
-[[Paper]](https://arxiv.org/pdf/2602.02477) | [[Code]](https://github.com/MasterVito/DAC-RL) | *Natural Language Processing, Reasoning Enhancement* | *CCF-A Conference*
-
-- <span style="background-color:rgba(2,34,141);color:white">ACL 2026</span>
- **Quantifying the Robustness of Retrieval-Augmented Language Models Against Spurious Features in Grounding Data** \\
-Shiping Yang, Jie Wu, Wenbiao Ding, et al., `Hengyuan Zhang`, Dongmei Zhang\\
-[[Paper]](https://arxiv.org/pdf/2503.05587) | *Natural Language Processing, Phenomenon Analysis* | *CCF-A Conference*
-
-- <span style="background-color:rgba(2,34,141);color:white">Preprint 2026</span>
- **MMFormalizer: Multimodal Autoformalization in the Wild** \\
- Jing Xiong, Qi Han, Yunta Hsieh, Hui Shen, et al., `Hengyuan Zhang`, Taiqiang Wu, Haochen Wang, Zhongwei Wan, Lingpeng Kong, Ngai Wong\\
-[[Paper]](https://arxiv.org/pdf/2601.03017) | *Natural Language Processing, Multimodal Analysis* | *Conference Preprint*
-
-
-
-- <span style="background-color:rgba(2,34,141);color:white">CVPR 2026</span>
- **Residual Decoding: Mitigating Hallucinations in Large Vision-Language Models via History-Aware Residual Guidance** \\
-Xinrong Chen, Xu Chu, Yingmin Qiu, `Hengyuan Zhang`, Jing Xiong, et al., Hayden Kwok-Hay So, Ngai Wong\\
-[[Paper]](https://arxiv.org/pdf/2602.01047) | *Natural Language Processing, Multimodal Analysis* | *CCF-A Conference*
-
-<!-- NIPS Sws-->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2024</div><img src='images/LoReKT.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-- <span style="background-color:rgba(2,34,141);color:white">NeurIPS 2025</span>
- **SwS: Self-aware Weakness-driven Problem Synthesis in Reinforcement Learning for LLM Reasoning** \\
- Xiao Liang, Zhong-Zhi Li, Yeyun Gong, Yang Wang, `Hengyuan Zhang`, Yelong Shen, Ying Nian Wu, Weizhu Chen\\
-[[Paper]](https://arxiv.org/pdf/2506.08989?) | *Natural Language Processing, Data Synthesis* | *CCF-A Conference*
-
-<!-- ACL 2025 yiyao-->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2024</div><img src='images/LoReKT.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-- <span style="background-color:rgba(2,34,141);color:white">ACL 2025</span>
- **Chain-of-Reasoning: Towards Unified Mathematical Reasoning in Large Language Models via a Multi-Paradigm Perspective** \\
-Yiyao Yu, Yuxiang Zhang, Dongdong Zhang, Xiao Liang, `Hengyuan Zhang`, et al., Yujiu Yang, Furu Wei\\
-[[Paper]](https://arxiv.org/pdf/2501.11110) | *Natural Language Processing, Fine-tuning Technique* | *CCF-A Conference*
-
-
-<!-- EMNLP TreeReview-->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2024</div><img src='images/LoReKT.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-- <span style="background-color:rgba(2,34,141);color:white">EMNLP 2025</span>
-**TreeReview: A Dynamic Tree of Questions Framework for Deep and Efficient LLM-based Scientific Peer Review** \\
-Yuan Chang, Ziyue Li, `Hengyuan Zhang`, Yuanbo Kong, Yanru Wu, Zhijiang Guo, Ngai Wong\\
-[[Paper]](https://arxiv.org/pdf/2506.07642) | *Natural Language Processing* | *CCF-B Conference*
-
-<!-- NAACL 2025-2 -->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2024</div><img src='images/BPO.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-- <span style="background-color:rgba(2,34,141);color:white">NAACL 2025</span>
- **BPO: Towards Balanced Preference Optimization between Knowledge Breadth and Depth in Alignment**\\
-Sizhe Wang, Yongqi Tong, `Hengyuan Zhang`, Dawei Li, Xin Zhang, Tianlong Chen \\
-[[Paper]](https://arxiv.org/pdf/2411.10914) | *Natural Language Processing, Fine-tuning Technique* | *CCF-B Conference*
-
-
-<!-- EMNLP GuiLoMo-->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2024</div><img src='images/LoReKT.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-<!-- - <span style="background-color:rgba(2,34,141);color:white">Preprint 2025</span>
- **GuiLoMo: Allocating Expert Number and Rank for LoRA-MoE via Bilevel Optimization with GuidedSelection Vectors** \\
-`Hengyuan Zhang`, Xinrong Chen, Yingmin Qiu, Xiao Liang, et al., Hayden Kwok-Hay So, Ngai Wong\\
-[[Paper]](https://arxiv.org/pdf/2506.14646?) | *Natural Language Processing, Fine-tuning Technique* | *Conference Preprint* -->
-
-
-
-
-<!-- ACL 2025 shiping-->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2024</div><img src='images/LoReKT.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-
-
-<!-- TKDE -->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2024</div><img src='images/LoReKT.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-- <span style="background-color:rgba(2,34,141);color:white">Preprint 2024</span>
- **Improving Low-Resource Knowledge Tracing Tasks by Supervised Pre-training and Importance Mechanism Fine-tuning**\\
-`Hengyuan Zhang`, Zitao Liu, Shuyan Huang, Chenming Shang, Bojun Zhan, Yong Jiang\\
-[[Paper]](https://arxiv.org/pdf/2403.06725.pdf) | [[Code]](https://anonymous.4open.science/r/LoReKT-C619/README.md) | *Data Mining, Education Recommendation* | *Journal Preprint*
-
-<!-- ICLR 2025 -->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2024</div><img src='images/LoReKT.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-<!-- - <span style="background-color:rgba(2,34,141);color:white">Preprint 2024</span>
- **Compositional Generalization Through Neuroscience-inspired Geometric Constraints on Representation Structure**\\
-Chenming Shang, Shiji Zhou, `Hengyuan Zhang`, Xinchen Zhang, Lei Ke, Yuwang Wang, Yujiu Yang\\
-[[Paper]](https://ns7kunkhuh.feishu.cn/file/EI8jb6luDoiDQUxYosVc2q3enGd?from=from_copylink) | *Computer Vision, Cognitive Science, Interpretability in Representation* | *Conference Preprint* -->
-
-<!-- CogSci CBM -->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CogSci 2024</div><img src='images/CogSci.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-- <span style="background-color:rgba(2,34,141);color:white">CogSci 2024</span>
- **Understanding Multimodal Deep Neural Networks: A Concept Selection View**\\
-Chenming Shang, `Hengyuan Zhang`, Hao Wen, Yujiu Yang\\
-[[Paper]](https://arxiv.org/pdf/2404.08964.pdf) | *Computer Vision, Cognitive Science, Interpretability in Prediction* | *CCF-B Conference*
-
-
-
-<!-- CVPR Res-CBM -->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2024</div><img src='images/Res-CBM.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-- <span style="background-color:rgba(2,34,141);color:white">CVPR 2024</span>
- **Incremental Residual Concept Bottleneck Model**\\
-Chenming Shang, Shiji Zhou, `Hengyuan Zhang`, Yujiu Yang, Xinzhe Ni, Yuwang Wang\\
-[[Paper]](https://arxiv.org/pdf/2404.08978.pdf) | [[Code]](https://github.com/HelloSCM/Res-CBM) | *Computer Vision, Cognitive Science, Interpretability in Prediction* | *CCF-A Conference*
-
-
-
-
-<!-- emnlp character -->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2023</div><img src='images/emnlp2023-character.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-- <span style="background-color:rgba(2,34,141);color:white">EMNLP 2023</span>
- **Multi-level Contrastive Learning for Script-based Character Understanding**\\
-Dawei Li, `Hengyuan Zhang`, Yanran Li, Shiping Yang\\
-[[Paper]](https://arxiv.org/pdf/2310.13231v1.pdf) | [[Code]](https://github.com/David-Li0406/Script-based-Character-Understanding) | *Natural Language Processing, Cognitive Science* | *CCF-B Conference*
-
-
-<!-- ACL BEA workshop -->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2023 BEA</div><img src='images/prompt-contrast-def-gen.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-- <span style="background-color:rgba(2,34,141);color:white">ACL 2023 BEA</span>
- **Assisting Language Learners: Automated Trans-Lingual Definition Generation via Contrastive Prompt Learning**\\
-`Hengyuan Zhang`, Dawei Li, Yanran Li, Chenming Shang, Chufan Shi, Yong Jiang\\
-[[Paper]](https://arxiv.org/abs/2306.06058) | [[Code]](https://github.com/rattlesnakey/Prompt-Contrastive-Def-Gen) | *Natural Language Processing, Education, Interpretability in Representation* | *CCF-A Conference Workshop*
-
-
-
-<!-- AACL 2022 def-gen -->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AACL 2022 Oral</div><img src='images/def-gen-contrast.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-- <span style="background-color:rgba(2,34,141);color:white">AACL 2022</span><span style="color:red">(Oral)</span>
- **Fine-grained Contrastive Learning for Definition Generation**\\
-`Hengyuan Zhang`, Dawei Li, Shiping Yang, Yanran Li\\
-[[Paper]](https://arxiv.org/abs/2210.00543) | [[Code]](https://github.com/rattlesnakey/Definition-Gneration-Contrastive) | *Natural Language Processing, Education, Interpretability in Representation* | *Conference*
-
-
-
-<!-- - <span style="background-color:rgba(2,34,141);color:white">AACL 2022</span><span style="color:red">(Oral)</span>
-**Fine-grained Contrastive Learning for Definition Generation**\\ 
-`Hengyuan Zhang`, Dawei Li, Shiping Yang, Yanran Li\\
-[[Paper]](https://arxiv.org/abs/2210.00543) | [[Code]](https://github.com/rattlesnakey/Definition-Gneration-Contrastive) | *Natural Language Processing, Education, Interpretability in Representation* | *Conference* -->
-
-
-<!-- ACL 2022 multitask -->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2022</div><img src='images/multitask-def-gen.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-<!-- - <span style="background-color:rgba(2,34,141);color:white">ACL 2022</span>
- **Multitasking Framework for Unsupervised Simple Definition Generation**\\
-Cunliang Kong, Yun Chen, `Hengyuan Zhang`, Liner Yang, Erhong Yang\\
-[[Paper]](https://arxiv.org/abs/2203.12926) | [[Code]](https://github.com/blcuicall/SimpDefiner) | *Natural Language Processing, Education, Interpretability in Representation* | *CCF-A Conference* -->
-
-
-
-<!-- NAACL SemEval -->
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NAACL 2022 SemEval</div><img src='images/semeval.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1"> -->
-<!-- - <span style="background-color:rgba(2,34,141);color:white">NAACL 2022 SemEval</span>
- **SemEval-2022 Task 1: Cross-Attention Multitasking Framework for Definition Modeling**\\
-Cunliang Kong, Yujie Wang, Ruining Chong, Liner Yang, `Hengyuan Zhang`, Erhong Yang\\
-[[Paper]](https://arxiv.org/abs/2204.07701) | [[Code]](https://github.com/blcuicall/SemEval2022-Task1-DM) | *Natural Language Processing, Education, Interpretability in Representation* | *CCF-B Conference* -->
-
-
+  </div>
+</details>
 
 
 <span class='anchor' id='-intern'></span>
-# 💻 Interships
-<!-- icall -->
-<!-- <img class="svg" src="/images/icall.png" width="60pt">Advanced Innovation Center for Language Resources, Beijing 
-<br>
-- *Mar. 2019 - Oct. 2021*, Research Assistant, working with [Cunliang Kong](https://scholar.google.com/citations?hl=zh-CN&user=XMkdWRwAAAAJ&view_op=list_works&sortby=pubdate) and [Liner Yang](https://tianlinyang.github.io/index_en.html) -->
+# 💻 Internships
 
+<div class="intern-grid">
 
-<!-- baidu -->
-<!-- <img class="svg" src="/images/baidu.png" width="60pt">Baidu, Search Strategy Lab, Beijing
-<br>
-- *Mar. 2021 - Jul. 2021*, Engineering Intern, working with Ge Chen -->
-<!-- <img class="svg" src="/images/baidu.png" width="60pt">Baidu, Search Strategy Lab, Beijing
-<br>
-- *Mar. 2021 - Jul. 2021*, Engineering Intern -->
+  <div class="intern-card">
+    <div class="intern-logo"><img src="/images/xiaomi-logo.png" alt="Xiaomi"></div>
+    <div class="intern-body">
+      <div class="intern-role">Xiaomi, AI Lab</div>
+      <div class="intern-meta"><i class="far fa-calendar"></i> Mar. 2022 – Sept. 2022 · Beijing</div>
+      <div class="intern-meta"><i class="fas fa-user-graduate"></i> Research Intern</div>
+      <div class="intern-mentors">Working with <a href="https://scholar.google.com/citations?user=URdBBQUAAAAJ&hl=en">Yanran Li</a></div>
+    </div>
+  </div>
 
-<!-- <br> -->
-<!-- xiaomi -->
-<!-- <img class="svg" src="/images/xiaomi-logo.png" width="30pt"> Xiaomi, AI Lab, Beijing
-<br>
-- *Mar. 2022 - Sept. 2022*, Research Intern, working with Tong Chen and [Yanran Li](https://scholar.google.com/citations?user=URdBBQUAAAAJ&hl=zh-CN) -->
-<img class="svg" src="/images/xiaomi-logo.png" width="30pt"> Xiaomi, AI Lab, Beijing
-<br>
-- *Mar. 2022 - Sept. 2022*, Research Intern
+  <div class="intern-card">
+    <div class="intern-logo"><img src="/images/tencent.png" alt="Tencent AI Lab"></div>
+    <div class="intern-body">
+      <div class="intern-role">Tencent, AI Lab</div>
+      <div class="intern-meta"><i class="far fa-calendar"></i> Mar. 2023 – Jul. 2023 · Shenzhen</div>
+      <div class="intern-meta"><i class="fas fa-user-graduate"></i> Research Intern</div>
+      <div class="intern-mentors">Working with <a href="https://scholar.google.com/citations?user=aSJcgQMAAAAJ&hl=en">Wei Bi</a></div>
+    </div>
+  </div>
 
+  <div class="intern-card">
+    <div class="intern-logo"><img src="/images/sensetime.png" alt="Sensetime"></div>
+    <div class="intern-body">
+      <div class="intern-role">Sensetime, Research</div>
+      <div class="intern-meta"><i class="far fa-calendar"></i> Aug. 2023 – Mar. 2024 · Shenzhen</div>
+      <div class="intern-meta"><i class="fas fa-user-graduate"></i> Research Intern</div>
+      <div class="intern-mentors">Working with <a href="https://scholar.google.com/citations?user=IhYATC0AAAAJ&hl=en">Fei Tan</a> and <a href="https://scholar.google.com/citations?user=cbYCaq4AAAAJ&hl=en">Ziqing Yang</a></div>
+    </div>
+  </div>
 
+  <div class="intern-card">
+    <div class="intern-logo"><img class="logo--amd" src="/images/AMD_logo.svg" alt="AMD"></div>
+    <div class="intern-body">
+      <div class="intern-role">AMD, Quantization Group</div>
+      <div class="intern-meta"><i class="far fa-calendar"></i> Feb. 2025 – Aug. 2025 · Beijing</div>
+      <div class="intern-meta"><i class="fas fa-user-graduate"></i> Research Intern</div>
+      <div class="intern-mentors">Working with <a href="https://rocm.blogs.amd.com/authors/lin-zhao.html">Lin Zhao</a></div>
+    </div>
+  </div>
 
-<!-- <br> -->
-<!-- tencent -->
-<!-- <img class="svg" src="/images/tencent.png" width="70pt"> Tencent, AI Lab, Shenzhen
-<br>
-- *Mar. 2023 - Jul. 2023*, Research Intern, working with [Wei Bi](https://scholar.google.com/citations?hl=zh-CN&user=aSJcgQMAAAAJ&view_op=list_works&sortby=pubdate) -->
-<img class="svg" src="/images/tencent.png" width="70pt"> Tencent, AI Lab, Shenzhen
-<br>
-- *Mar. 2023 - Jul. 2023*, Research Intern
+  <div class="intern-card">
+    <div class="intern-logo"><img src="/images/MSRA.png" alt="Microsoft Research Asia"></div>
+    <div class="intern-body">
+      <div class="intern-role">Microsoft Research Asia, NLC Group</div>
+      <div class="intern-meta"><i class="far fa-calendar"></i> Mar. 2024 – Dec. 2024 · Beijing</div>
+      <div class="intern-meta"><i class="fas fa-user-graduate"></i> Research Intern</div>
+      <div class="intern-mentors">Working with <a href="https://scholar.google.com/citations?user=w2qu71oAAAAJ&hl=en">Dongdong Zhang</a> and <a href="https://scholar.google.com/citations?user=G-V1VpwAAAAJ&hl=en">Furu Wei</a></div>
+      <div class="intern-award">🏆 I got the <a href="https://my.feishu.cn/file/E9q9bP7uvo9bXOx5jIPcO61AnkW?from=from_copylink">"Microsoft Stars of Tomorrow" Award</a> during the internship</div>
+    </div>
+  </div>
 
-<!-- <br> -->
-<!-- sensetime -->
-<!-- <img class="svg" src="/images/sensetime.png" width="85pt">Sensetime, Research, Shenzhen
-<br>
-- *Aug. 2023 - Mar. 2024*, Research Intern, working with [Fei Tan](https://scholar.google.com/citations?hl=zh-CN&user=IhYATC0AAAAJ&view_op=list_works&sortby=pubdate) -->
-<img class="svg" src="/images/sensetime.png" width="85pt"> Sensetime, Research, Shenzhen
-<br>
-- *Aug. 2023 - Mar. 2024*, Research Intern
-<!-- <br> -->
+  <div class="intern-card">
+    <div class="intern-logo"><img src="/images/tencent-hunyuan.png" alt="Tencent Hunyuan"></div>
+    <div class="intern-body">
+      <div class="intern-role">Tencent, Hunyuan</div>
+      <div class="intern-meta"><i class="far fa-calendar"></i> Sept. 2025 – Jul. 2026 · Shenzhen</div>
+      <div class="intern-meta"><i class="fas fa-user-graduate"></i> Research Intern</div>
+      <div class="intern-mentors">Working with <a href="https://scholar.google.com/citations?user=j3OX8KUAAAAJ&hl=en">Ruobing Xie</a></div>
+      <div class="intern-program">
+        <i class="fas fa-award" aria-hidden="true"></i>
+        <span>Joined the <strong>Tencent Rhino-Bird Elite Research Program</strong> during this internship, and received the <a href="https://my.feishu.cn/file/SydHbB70jo2C3MxKLwScDFwHncb?from=from_copylink">"Outstanding Student (2/75)" Award</a>.</span>
+      </div>
+    </div>
+  </div>
 
-<!--MSRA -->
-<!-- <img class="svg" src="/images/MSRA.png" width="60pt">Microsoft Research Asia, NLC Group, Beijing
-<br>
-- *Mar. 2024 - Dec. 2024*, Research Intern, working with [DongDong Zhang](https://scholar.google.com/citations?user=w2qu71oAAAAJ&hl=en) 
-  - I got the <span style="color:red">"Microsoft Stars of Tomorrow"</span> Award during the internship -->
-
-<img class="svg" src="/images/MSRA.png" width="60pt"> Microsoft Research Asia, NLC Group, Beijing
-<br>
-- *Mar. 2024 - Dec. 2024*, Research Intern
-  - I got the <span style="color:red">"Microsoft Stars of Tomorrow"</span> Award during the internship
-
-<img class="svg" src="/images/AMD_logo.svg" width="60pt"> AMD, Quantization Group, Beijing
-<br>
-- *Feb. 2025 - Aug. 2025*, Research Intern
-  
-<img class="svg" src="/images/tencent-logo.png" width="60pt"> Tencent Rhino-Bird Elite Research Program, Shenzhen
-<br>
-- *Sept. 2025 - Jul.* 2026, Research Intern
-  - I got the <span style="color:red">"Out Standing Student (2/75)"</span> Award during the internship
-
-<!-- <br> -->
-
-
+</div>
 
 
 <br>
 <span class='anchor' id='-honor'></span>
 
 # 🏅 Selected Honors and Awards
-👉  HKU Y S and Christabel Lung Postgraduate Scholarship (Top 3%, HKD $ 20,000) \| *2025*
 
-👉  Tsinghua University Comprehensive First-Class Scholarship (Top 3%, RMB ¥ 10,000) \| *2024*
-
-👉  Tsinghua University General Excellence Scholarship (Top 5%, RMB ¥ 4,000) \| *2023*
-
-👉  National Scholarship (Top 1%, 3 Times, RMB ¥ 24,000) \| *2019, 2020, 2021*
-
-👉  Outstanding Graduate Student of Beijing (Top 3%) \| *2022*
-
-👉  Excellent League Member of Beijing (Top 3%) \| *2021*
-
-👉  Merit Student of Beijing (Top 3%) \| *2021*
-
-👉  Meritorious Winner of Interdisciplinary Contest in Modeling (Top 5%) \| *2021*
-
-👉  Computer Design Competition National Second Prize (Top 5%) \| *2020*
-
-👉  CUMCM-Beijing Area First Prize (Top 5%) \| *2020*     
-
-👉  Xiaomi Third Hacker Marathon Excellence (Top 7%, RMB ¥ 3,000) \| *2022*
+<div class="honor-grid">
+  <div class="honor-item"><span class="honor-year">2025</span><span>HKU Y S and Christabel Lung Postgraduate Scholarship (Top 3%, HKD $20,000)</span></div>
+  <div class="honor-item"><span class="honor-year">2024</span><span>Tsinghua University Comprehensive First-Class Scholarship (Top 3%, RMB ¥10,000)</span></div>
+  <div class="honor-item"><span class="honor-year">2023</span><span>Tsinghua University General Excellence Scholarship (Top 5%, RMB ¥4,000)</span></div>
+  <div class="honor-item"><span class="honor-year">2019–21</span><span>National Scholarship (Top 1%, 3 Times, RMB ¥24,000)</span></div>
+  <div class="honor-item"><span class="honor-year">2022</span><span>Outstanding Graduate Student of Beijing (Top 3%)</span></div>
+  <div class="honor-item"><span class="honor-year">2021</span><span>Excellent League Member of Beijing (Top 3%)</span></div>
+  <div class="honor-item"><span class="honor-year">2021</span><span>Merit Student of Beijing (Top 3%)</span></div>
+  <div class="honor-item"><span class="honor-year">2021</span><span>Meritorious Winner of Interdisciplinary Contest in Modeling (Top 5%)</span></div>
+  <div class="honor-item"><span class="honor-year">2020</span><span>Computer Design Competition National Second Prize (Top 5%)</span></div>
+  <div class="honor-item"><span class="honor-year">2020</span><span>CUMCM-Beijing Area First Prize (Top 5%)</span></div>
+  <div class="honor-item"><span class="honor-year">2022</span><span>Xiaomi Third Hacker Marathon Excellence (Top 7%, RMB ¥3,000)</span></div>
+</div>
 
 
 
@@ -550,7 +681,5 @@ Cunliang Kong, Yujie Wang, Ruining Chong, Liner Yang, `Hengyuan Zhang`, Erhong 
     <img src="images/life8_2.jpg" alt="Life 8" style="width: 100%; border-radius: 8px; aspect-ratio: 1; object-fit: cover;" />
   </div>
 </div>
-
-
 
 

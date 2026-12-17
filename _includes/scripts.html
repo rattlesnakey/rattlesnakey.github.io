@@ -1,4 +1,54 @@
 <script src="assets/js/main.min.js"></script>
 
+<!-- Back to top -->
+<a href="#" class="back-to-top" id="backToTop" target="_self" aria-label="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</a>
+<script>
+  (function () {
+    var btn = document.getElementById('backToTop');
+    if (!btn) return;
+    function onScroll() {
+      if (window.pageYOffset > 320) { btn.classList.add('is-visible'); }
+      else { btn.classList.remove('is-visible'); }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+</script>
+
+<!-- Floating table of contents: handle appears after the hero, panel opens on hover -->
+<script>
+  (function () {
+    var toc = document.getElementById('pageToc');
+    var handle = document.getElementById('tocHandle');
+    if (!toc) return;
+
+    function onScroll() {
+      if (window.pageYOffset > 420) { toc.classList.add('is-active'); }
+      else { toc.classList.remove('is-active'); toc.classList.remove('is-open'); }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // click toggles, so it also works on touch devices where hover does not exist
+    if (handle) {
+      handle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        toc.classList.toggle('is-open');
+      });
+    }
+
+    // close after choosing a destination, and when clicking elsewhere
+    var links = toc.querySelectorAll('a');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function () { toc.classList.remove('is-open'); });
+    }
+    document.addEventListener('click', function (e) {
+      if (!toc.contains(e.target)) { toc.classList.remove('is-open'); }
+    });
+  })();
+</script>
+
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}
