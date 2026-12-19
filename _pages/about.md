@@ -309,6 +309,7 @@ redirect_from:
   <a class="pub-link" href="https://github.com/YuanChang98/tree-review"><i class="fas fa-code"></i> Code</a>
 </div>
 <div class="pub-tags"><span class="pub-tag">LLM Agent Application</span><span class="pub-tag">Scientific Peer Review</span><span class="pub-tag pub-tag--rank">CCF-B Conference</span></div>
+<div class="pub-note">This paper proposes TreeReview, which models paper review as a hierarchical and bidirectional question-answering process, recursively decomposing high-level questions and aggregating answers from leaf to root. It yields more comprehensive, expert-aligned reviews while cutting LLM token usage by up to 80%.</div>
 </div>
 </div>
 
@@ -442,6 +443,7 @@ redirect_from:
   <a class="pub-link" href="https://anonymous.4open.science/r/LoReKT-C619/README.md"><i class="fas fa-code"></i> Code</a>
 </div>
 <div class="pub-tags"><span class="pub-tag">Knowledge Tracing</span><span class="pub-tag">Education Recommendation</span><span class="pub-tag pub-tag--rank">Journal Preprint</span></div>
+<div class="pub-note">This paper proposes LoReKT, a pre-training and fine-tuning framework for low-resource knowledge tracing. It simplifies DLKT architectures to a pure stack of transformer decoders, and uses an importance mechanism to prioritize updating highly important parameters during fine-tuning.</div>
 </div>
 </div>
 
@@ -546,7 +548,7 @@ redirect_from:
     <div class="intern-logo"><img src="/images/tencent-hunyuan.png" alt="Tencent Hunyuan"></div>
     <div class="intern-body">
       <div class="intern-role">Tencent, Hunyuan</div>
-      <div class="intern-meta"><i class="far fa-calendar"></i> Sept. 2025 – Jul. 2026 · Shenzhen</div>
+      <div class="intern-meta"><i class="far fa-calendar"></i> Sept. 2025 – Dec. 2026 · Shenzhen</div>
       <div class="intern-meta"><i class="fas fa-user-graduate"></i> Research Intern</div>
       <div class="intern-mentors">Working with <a href="https://scholar.google.com/citations?user=j3OX8KUAAAAJ&hl=en">Ruobing Xie</a></div>
       <div class="intern-program">
@@ -591,7 +593,7 @@ redirect_from:
 # 📌 Miscellaneous
  <!-- [[**Rednote**]] -->
 ## 📖 Academic & Community Engagement
-- I once led the Academic Department of SIGS Student Union at Tsinghua University. During which, I organized academic activities such as academic forums and experience-sharing sessions. I am also a member of the Beijing Xiamen ECC (北京厦门企业商会), actively participating in sharing activities [[Link]](https://mp.weixin.qq.com/s/DFG97r0-hL12VYFAeshpHA). Furthermore, I am keen on participating in academic events to present my ideas and making a positive impact on the community.
+- I once led the Academic Department of SIGS Student Union at Tsinghua University. During which, I organized academic activities such as academic forums and experience-sharing sessions. I am also a member of the Beijing Xiamen ECC (北京厦门企业商会), actively participating in sharing activities (<a class="inline-link" href="https://mp.weixin.qq.com/s/DFG97r0-hL12VYFAeshpHA"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>event announcement</a>). Furthermore, I am keen on participating in academic events to present my ideas and making a positive impact on the community.
 
 <div style="display: flex; justify-content: space-between; gap: 2%; margin-top: 15px;">
   <!-- 注意：请将这里的 src 替换为你真实的学术活动照片路径 -->
@@ -601,19 +603,22 @@ redirect_from:
 </div>
 
 
-- I am actually a person with a strong desire to share. In my spare time, I actively write blogs on [[<img src="https://cdn.simpleicons.org/xiaohongshu/FF2442" width="27" style="vertical-align: middle; margin-bottom: 2px;"> **Rednote**]](https://www.xiaohongshu.com/user/profile/5b436cc5f7e8b976f413343f?xsec_token=YBv9botEIHUitz7ZFPPhcIIdqhpMeuw6qak58zvB3MiLc=&xsec_source=app_share&xhsshare=CopyLink&appuid=5b436cc5f7e8b976f413343f&apptime=1746533636&share_id=4cf62cfa0abb409ab33119e85f32af07), [[<img src="https://cdn.simpleicons.org/wechat/07C160" width="22" style="vertical-align: middle; margin-bottom: 2px;"> **Wechat Official Account**]](https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk0NTI3ODI2OQ==&scene=124#wechat_redirect), and [[<img src="https://cdn.simpleicons.org/bilibili/FB7299" width="22" style="vertical-align: middle; margin-bottom: 2px;"> **Bilibili**]](https://space.bilibili.com/14709944?spm_id_from=333.1007.0.0) (阿源的NLP碎碎念) to share knowledge and experiences. The selected blogs are as follows:
-  - [Interpreting Arithmetic Calculation Modules within LLMs](https://mp.weixin.qq.com/s/D4z8zHmr3cij5_d5rOgLwg)
-  - [Interpreting Security Modules within Large Language Model](https://mp.weixin.qq.com/s/3693Q7NPnRoH0r4S0RiEDA?token=889452301&lang=zh_CN)
-  - [Do Llama Work in English?](https://mp.weixin.qq.com/s/8EB1q8w9DmIw_M7msK_cgw?token=889452301&lang=zh_CN)
-  - [Interpreting Linguistic Regions with in LLMs](https://mp.weixin.qq.com/s/-FHKqUieqJuO3VoTozS4Mw) 
-  - [Prevent Catastrophic Forgetting via SoftMask Mechanism](https://mp.weixin.qq.com/s/udjiYzt7cwCdlH1a98ylbA)
-  - [The Key Components in Transformer](https://mp.weixin.qq.com/s/hXMEQ7ZPF53-iyOzZRXXZg)
-  - [The Evaluation of Instruction Following](https://mp.weixin.qq.com/s/m3RHJ9q-RCkGL33AewdDUg)
-  - [Skill Localization of Large Language Model](https://mp.weixin.qq.com/s/x61tHD896Leoz8DO-0weAg)
-  - [iMAge-guided Text GeneratIon with CLIP](https://mp.weixin.qq.com/s/fQ6t96aqAgvRDAIjIt9QYA)
-
-
-- I also participated in social activities such as rural revitalization, representing Tsinghua in a Swiss "Global Warming" forum, and helping international students with Chinese, computer, and math.
+<ul class="misc-list">
+  <li>I am actually a person with a strong desire to share. In my spare time, I actively write blogs on <a class="share-pill" href="https://www.xiaohongshu.com/user/profile/5b436cc5f7e8b976f413343f?xsec_token=YBv9botEIHUitz7ZFPPhcIIdqhpMeuw6qak58zvB3MiLc=&xsec_source=app_share&xhsshare=CopyLink&appuid=5b436cc5f7e8b976f413343f&apptime=1746533636&share_id=4cf62cfa0abb409ab33119e85f32af07"><img src="https://cdn.simpleicons.org/xiaohongshu/FF2442" alt="">Rednote</a>, <a class="share-pill" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk0NTI3ODI2OQ==&scene=124#wechat_redirect"><img src="https://cdn.simpleicons.org/wechat/07C160" alt="">WeChat Official Account</a>, and <a class="share-pill" href="https://space.bilibili.com/14709944?spm_id_from=333.1007.0.0"><img src="https://cdn.simpleicons.org/bilibili/FB7299" alt="">Bilibili</a> (阿源的NLP碎碎念) to share knowledge and experiences. The selected blogs are as follows:
+    <div class="blog-grid">
+      <a class="blog-item" href="https://mp.weixin.qq.com/s/D4z8zHmr3cij5_d5rOgLwg"><i class="fas fa-pen-nib" aria-hidden="true"></i><span>Interpreting Arithmetic Calculation Modules within LLMs</span></a>
+      <a class="blog-item" href="https://mp.weixin.qq.com/s/3693Q7NPnRoH0r4S0RiEDA?token=889452301&lang=zh_CN"><i class="fas fa-pen-nib" aria-hidden="true"></i><span>Interpreting Security Modules within Large Language Model</span></a>
+      <a class="blog-item" href="https://mp.weixin.qq.com/s/8EB1q8w9DmIw_M7msK_cgw?token=889452301&lang=zh_CN"><i class="fas fa-pen-nib" aria-hidden="true"></i><span>Do Llama Work in English?</span></a>
+      <a class="blog-item" href="https://mp.weixin.qq.com/s/-FHKqUieqJuO3VoTozS4Mw"><i class="fas fa-pen-nib" aria-hidden="true"></i><span>Interpreting Linguistic Regions with in LLMs</span></a>
+      <a class="blog-item" href="https://mp.weixin.qq.com/s/udjiYzt7cwCdlH1a98ylbA"><i class="fas fa-pen-nib" aria-hidden="true"></i><span>Prevent Catastrophic Forgetting via SoftMask Mechanism</span></a>
+      <a class="blog-item" href="https://mp.weixin.qq.com/s/hXMEQ7ZPF53-iyOzZRXXZg"><i class="fas fa-pen-nib" aria-hidden="true"></i><span>The Key Components in Transformer</span></a>
+      <a class="blog-item" href="https://mp.weixin.qq.com/s/m3RHJ9q-RCkGL33AewdDUg"><i class="fas fa-pen-nib" aria-hidden="true"></i><span>The Evaluation of Instruction Following</span></a>
+      <a class="blog-item" href="https://mp.weixin.qq.com/s/x61tHD896Leoz8DO-0weAg"><i class="fas fa-pen-nib" aria-hidden="true"></i><span>Skill Localization of Large Language Model</span></a>
+      <a class="blog-item" href="https://mp.weixin.qq.com/s/fQ6t96aqAgvRDAIjIt9QYA"><i class="fas fa-pen-nib" aria-hidden="true"></i><span>iMAge-guided Text GeneratIon with CLIP</span></a>
+    </div>
+  </li>
+  <li>I also participated in social activities such as rural revitalization, representing Tsinghua in a Swiss "Global Warming" forum, and helping international students with Chinese, computer, and math.</li>
+</ul>
 
 <div style="display: flex; justify-content: space-between; gap: 2%; margin-top: 15px;">
   <!-- 注意：请将这里的 src 替换为你真实的学术活动照片路径 -->
